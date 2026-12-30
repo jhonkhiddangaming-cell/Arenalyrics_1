@@ -9,6 +9,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
-      - run: unzip -o ArenaLyrics0.5.zip -d src && bash src/build.sh
+      - run: unzip -o ArenaLyrics0.6.zip -d src && bash src/build.sh
         env:
           GH_TOKEN: ${{ github.token }}
